@@ -1,0 +1,5 @@
+/vendor/
+/var/app.sqlite
+.idea/
+.vscode/
+*.log
